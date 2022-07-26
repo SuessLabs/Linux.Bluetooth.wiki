@@ -1,6 +1,6 @@
 # Generating with Tmds.DBus
 
-Generating interfaces with Tmds.DBus v0.10.1.
+Generating interfaces with Tmds.DBus v0.11.0.
 
 Skip ahead to the **Generate Interfaces** section, if you already have it installed.
 
@@ -29,7 +29,7 @@ If the required SDK it's not installed, continue. Referenced by [Install the SDK
 $ sudo apt-get update; \
   sudo apt-get install -y apt-transport-https && \
   sudo apt-get update && \
-  sudo apt-get install -y dotnet-sdk-5.0
+  sudo apt-get install -y dotnet-sdk-6.0
 ```
 
 After installation, validate it again.
