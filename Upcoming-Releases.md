@@ -5,9 +5,11 @@
 * `LEAdvertisement`
 * `DBusBase` class
 
-### Server Example
+### Samples
 
-Although Linux.Bluetooth already supports creating a Server; make a simple example.
+1. BleServer - Sample Server
+   * Simple GUI Linux.Bluetooth server example
+2. Renamed `BleTest` to `BleAdvanced`
 
 ## Design Considerations
 
