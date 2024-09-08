@@ -7,9 +7,9 @@
 
 ### Samples
 
-1. BleServer - Sample Server
-   * Simple GUI Linux.Bluetooth server example
-2. Renamed `BleTest` to `BleAdvanced`
+1. NEW: BleClient - Simple GUI client example
+2. NEW: BleServer - Simple GUI server example
+3. Renamed `BleTest` to `BleAdvanced`
 
 ## Design Considerations
 
