@@ -36,6 +36,11 @@ Refactored namespaces to match Bluetooth hierarchy
 
 Eliminate the `Linux.Bluetooth.Extensions` namespace, and place in the same namespace as the class which it extends.
 
+### Extension - Part 1
+
+* `Adapter1Extensions.SetPoweredAsync(bool on/off)`
+  * NEW AdapterExtension --> `PowerOnAsync()` and `PowerOffAsync()`
+
 ## Under Consideration
 
 * Support BT Classic
