@@ -9,11 +9,14 @@
 
 ## Bluetooth Terminology
 
+* Bluetooth - A packet-basted protocol with a master/slave architecture.
+  * One master may communicate with up to seven slaves
+* Master - Also known as the client
+* Slave - Also known as the server
 * Server - Also known as the slave device.
-  * Servers can advertise themselves for connection
+  * Servers can allow for multiple connections to it
   * Clients connect to the server
   * Servers cannot initiate connections themselves
-  * Servers can allow for multiple connections to it
+  * Some 
   * i.e. Wireless speakers
-* Client - Device which connects to the server
-  * i.e. Cellphone
+* MAC - Media Access Control
